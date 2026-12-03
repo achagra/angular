@@ -24,12 +24,12 @@
     <td>{{ conference.title | uppercase }}</td>
     <td>{{ conference.date }}</td>
     <td>{{ conference.address }}</td>
-    <td>{{ conference.nbr_Max - conference.nbr_Participation }}</td>
+    <td>{{ conference.nbr_Max-conference.nbr_Participation }}</td>
     <td>
       <!-- Property binding: [property]="variable" -->
       <!-- Event binding: (event)="action()" -->
       <button class="btn btn-sm btn-success"
-              [hidden]="!(conference.nbr_Max - conference.nbr_Participation > 0)"
+              [hidden]="!(conference.nbr_Max-conference.nbr_Participation > 0)"
               (click)="participate(conference)">
         participate
       </button>
